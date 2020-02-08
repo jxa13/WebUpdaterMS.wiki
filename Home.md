@@ -1,3 +1,5 @@
+## How to use WebUpdaterMS
+
 Open the **WebUpdaterMS.ino** file in your Arduino IDE and change the following to match those of your Wi-Fi network:
 
 `const char* ssid = "YOUR_SSID";`
